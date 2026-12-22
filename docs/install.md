@@ -1,5 +1,7 @@
 # Installing eido
 
+`eido` is now part of [peppy](https://github.com/pepkit/peppy). For new work, install peppy 0.50 or newer (`pip install --upgrade peppy`) and use `peppy eido`. Version 0.3.0 is the last release of the separate `eido` package.
+
 Install from [GitHub releases](https://github.com/pepkit/eido/releases) or from PyPI using `pip`:
 
 - `pip install --user eido`: install into user space.

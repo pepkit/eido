@@ -2,6 +2,17 @@
 
 This project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html) and [Keep a Changelog](https://keepachangelog.com/en/1.0.0/) format.
 
+## [0.3.0] - 2026-12-22
+This is the last release. `eido` is now part of [peppy](https://github.com/pepkit/peppy) 0.50, as `peppy.eido` and `peppy eido`.
+
+### Added
+- Warn on import and in the command line that the package has moved
+- Type annotations
+
+### Changed
+- Require Python 3.10 or newer
+- Package with `pyproject.toml` in place of `setup.py`
+
 ## [0.2.4] - 2024-09-30
 
 ### Fixed

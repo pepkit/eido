@@ -1,23 +1,18 @@
 # <img src="docs/img/eido.svg" alt="eido logo" height="70">
 
 > [!WARNING]
-> ## This repository is deprecated and archived
+> **`eido` has moved into [`peppy`](https://github.com/pepkit/peppy). Version 0.3.0 is the last release of this package.**
 >
-> **`eido` is now part of [`peppy`](https://github.com/pepkit/peppy) as the `peppy.eido` module.**
+> Install peppy 0.50 or newer (`pip install "peppy>=0.50.0"`), uninstall `eido`, and change:
 >
-> This repository is a public archive and is no longer maintained. All supported
-> functionality has been merged into `peppy`. Please migrate:
+> | Before | Now |
+> |---|---|
+> | `import eido` | `import peppy.eido` |
+> | `from eido import validate_project` | `from peppy.eido import validate_project` |
+> | `eido validate`, `eido convert`, `eido inspect` | `peppy eido validate`, `peppy eido convert`, `peppy eido inspect` |
 >
-> ```python
-> # Before
-> import eido
->
-> # Now
-> import peppy.eido
-> ```
->
-> Install `peppy` and use `peppy.eido` going forward — see the
-> [peppy repository](https://github.com/pepkit/peppy) for details.
+> If another tool you use still does `import eido`, keep it until that tool is updated.
+> Please report issues in the [peppy repository](https://github.com/pepkit/peppy/issues).
 
 ![Run pytests](https://github.com/pepkit/eido/workflows/Run%20pytests/badge.svg)
 [![codecov](https://codecov.io/gh/pepkit/eido/branch/master/graph/badge.svg)](https://codecov.io/gh/pepkit/eido)

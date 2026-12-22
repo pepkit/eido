@@ -11,7 +11,7 @@ authors = [
 ]
 keywords = ["project", "metadata", "bioinformatics", "sequencing", "ngs", "workflow"]
 classifiers = [
-    "Development Status :: 4 - Beta",
+    "Development Status :: 7 - Inactive",
     "Programming Language :: Python :: 3.10",
     "Programming Language :: Python :: 3.11",
     "Programming Language :: Python :: 3.12",
@@ -57,7 +57,7 @@ testpaths = ["tests"]
 [tool.ruff]
 line-length = 88
 # webeido is a separate, un-modernized subproject
-extend-exclude = ["webeido"]
+extend-exclude = ["webeido", "docs"]
 
 [tool.ruff.lint]
 select = ["E", "F", "I"]

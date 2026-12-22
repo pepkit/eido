@@ -15,11 +15,10 @@ SUBPARSER_MSGS: dict[str, str] = {
 }
 PROP_KEY: str = "properties"
 
-# eido is archived; it is now shipped as the peppy.eido module within peppy
 DEPRECATION_MESSAGE: str = (
-    "eido is deprecated and this repository is now a public archive. "
-    "It is now part of the peppy package as the 'peppy.eido' module "
-    "(https://github.com/pepkit/peppy). Please migrate to 'import peppy.eido'."
+    "eido has moved into peppy and this is its last release. "
+    "Install peppy 0.50 or newer, import peppy.eido, "
+    "and run 'peppy eido' in place of 'eido'."
 )
 
 SAMPLES_KEY: str = "samples"
